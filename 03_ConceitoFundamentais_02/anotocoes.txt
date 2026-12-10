@@ -1,0 +1,9 @@
+Aula 02 - Function: arguments, this, bind vs call vc apply
+==========================================================
+Precisou delegar uma funcao que sera utilizada no futuro, lembrar sempre de atualizar o contexto utilizando o bind;
+
+Aula 03 - ESModules
+===================
+Não são só os metodos de import e export.
+O forma como os modulos são importados, a gestão e lógica de importação mudou completamente
+** mudou como?

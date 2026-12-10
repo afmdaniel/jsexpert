@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "vehicles": [
+      "Motocicleta",
+      "Carro",
+      "Caminhão"
+    ],
+    "kmTraveled": 10000,
+    "from": "2009-01-01",
+    "to": "2020-11-26"
+  },
+  {
+    "id": "2",
+    "vehicles": [
+      "Carro"
+    ],
+    "kmTraveled": "30000",
+    "from": "2023-01-01",
+    "to": "2024-01-01"
+  }
+]

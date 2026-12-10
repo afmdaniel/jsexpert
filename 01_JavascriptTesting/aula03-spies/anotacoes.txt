@@ -1,0 +1,9 @@
+1. Mocks foram criados, estão retornando como esperado.
+2. Stubs foram criados, não temos dependencias externas.
+
+3. Não é porque o valor retornou como esperado, que a função se comporta como esperado.
+Para isso servem os spies. Verificamos a quantidade de vezes que a função foi chamada, com quais parâmetros e quais foram os resultados;
+Isso acontece especialmente em funções recursivas ou depende de uma lógica complexa para um termo de parada;
+
+
+Ex: O sistema tá em loop, batendo na API de integração do cliente

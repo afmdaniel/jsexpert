@@ -1,0 +1,32 @@
+* NEM TUDO VAI SER TDD;
+
+TODA ESTRUTURA SERÁ CRIAR UTILIZANDO O PADRÃO EM LAYERS;
+
+Primeiro a gtn precisa criar a estrutura de todos os testes;
+Como a gnt vai fazer;
+fazer o setup;
+Criar as camadas necessários primeiro -> A NIVEL DE ESTRUTURA;
+
+** No TDD, nem sempre os testes são feitos antes,
+é preciso primeiro criar a estrutura do projeto
+para só depois testar a nível de funcionalidade.
+Caso contrário, teríamos bastante retrabalho;
+
+** Testar o que é regra de negócio.
+
+A camada SERVICE é responsável por trabalhar com regras de negócio da app;
+
+
+
+5 PASSO PARA TORNAR TDD MAIS FÁCIL:
+
+1. Decide the inputs and outputs;
+2. Choose function signature;
+3. Decide on one tiny aspect of the functionality;
+4. Implement test;
+5. Implement code;
+
+
+
+LINKS ÚTEIS:
+https://codeutopia.net/blog/2016/10/10/5-step-method-to-make-test-driven-development-and-unit-testing-easy/

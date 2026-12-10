@@ -1,0 +1,80 @@
+AULA 01 - Strict Mode
+=====================
+'use strict';
+
+** Usado por padrão por transpiladores, como babel, ts
+
+Evita:
+- variaveis com palavras reservadas;
+- valor a uma variavel inexistente;
+- forçar remoocao de instancia em memória;
+
+** FAZER CÓDIGO SEMPRE EM STRICT MODE;
+
+AULA 02 - CallStack e Memory Heap
+=================================
+
+- CallStack:
+  - Pilha de execução de funções
+  - Pilha de operações que guarda a sequencia de operações que um programa vai executar - armazena dados de tipos primitivos;
+- MemoryHeap (Pilha de Memòria)
+  - onde são armazenados os endereços de momeoria que podem ser apontados pelo callstack para trabalhar com dados de tipos de referência, que podem crescer dinamicamente;
+
+
+REFERENCIAS:
+https://levelup.gitconnected.com/understanding-call-stack-and-heap-memory-in-js-e34bf8d3c3a4
+https://medium.com/@allansendagi/javascript-fundamentals-call-stack-and-memory-heap-401eb8713204
+https://www.mattzeunert.com/2017/03/29/v8-object-size.html
+https://developer.mozilla.org/en-US/docs/Glossary/Primitive
+
+** Dados primitivos no JS são imutáveis. Isso quer dizer que, ao atribuir um novo valor a uma variável do tipo primitivo, ele não sobrescreve o valor daquele espaço de memória, mas cria um novo espaço, com um novo endereço e novo valor;
+então, aquela variável apontará para um novo endereço;
+** Os dados primitivos são armazenados na CALL STACK;
+** Os dados não primitivos são armazenados na MEMORY HEAP;
+** A grande diferença entre a CALLSTACK e MEMORY HEAP, é que a segunda consegue armazenar dados não ordenados que crescem dinamicamente, como array e objetos;
+
+Sâo dados primitivos:
+- string
+- number
+- bigint
+- boolean
+- undefined
+- symbol
+
+AULA 03 - Tipo de valor vs Tipo de referência
+=============================================
+
+AULA 04 - Coerção de Tipos e Obejcts lifecycle: toString, valueOf e Symbol.toPrimitive
+======================================================================================
+Coerção de Tipos - Converter tipos de dados para outros tipos;
+Só existem 3 tipo de conversão - string, number, boolean;
+
+Coerção implicita - geralmente usada com operados, quando somamos string com numero ou if quando variavel não é booleano, ou quando usa o loose equality operator (==)
+Coerção explicita - 
+
+AULA 05 - Prototype Chain - Herança em javascript
+=================================================
+- Tudo no JS é um objeto;
+- Herança é habilidade de acessar objetos e propriedade de um objeto pai a partir de um objeto derivado;
+- Em Js herança é realizada por PROTOTYPE
+
+
+- uma vez que utilizamos uma classe derivada de uma classe base, ela não deve quebrar as funcionalidade existentes no sistema (Liskov's Substitution Principle)
+
+O Princípio da Substituição de Liskov é um dos cinco princípios SOLID da programação orientada a objetos e foi formulado por Barbara Liskov em 1987. 
+Esse princípio estabelece que as classes derivadas (subclasses) devem ser substituíveis por suas classes base (superclasses) sem afetar a corretude do programa. 
+Em outras palavras, se uma classe A é uma subclasse de B, então A deve ser capaz de ser usada em qualquer lugar onde B é usada sem causar problemas.
+
+1. A classe derivada deve manter a mesma interface (métodos) que a classe base.
+2. A classe derivada não deve sobrescrever ou redefinir o comportamento dos métodos da classe base de uma maneira que viole o comportamento esperado.
+3. A classe derivada pode estender o comportamento da classe base, mas não pode restringir ou eliminar funcionalidades da classe base.
+
+- as entidades do sistema, com classes, devem ser abertas para extensao mas fechdas para modificação;
+  - podemos criar diferentes classe oabstratas adicionar comportamentos e extendelas, se uma classe concreta precisar de algo a mais, pode ser implemntados nesse classe sem mexer na base;
+
+
+
+FUNCAO CONSTRUTORA COM RETURN X SEM RETURN
+------------------------------------------
+o return dentro dela está retornando explicitamente um objeto diferente do que seria criado automaticamente usando this.
+Isso significa que o objeto criado a partir dessa função não terá seu protótipo associado à função construtora e, portanto, não herda suas propriedades e métodos.
